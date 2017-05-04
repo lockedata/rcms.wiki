@@ -1,0 +1,1 @@
+[Guidance](https://blog.testlodge.com/how-to-write-test-cases-for-software-with-sample/)
